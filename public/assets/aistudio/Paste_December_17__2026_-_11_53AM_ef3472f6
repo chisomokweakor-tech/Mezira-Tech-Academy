@@ -1,0 +1,1999 @@
+
+# MEZIRA TECH ACADEMY
+## COMPLETE WEBSITE CONTENT AND DEVELOPMENT BRIEF
+
+# 1. GENERAL WEBSITE DESIGN INSTRUCTIONS
+
+Build a modern, professional, visually attractive and responsive website for MEZIRA TECH ACADEMY.
+
+The website should communicate professionalism, technological innovation, practical education, career development and employment opportunities.
+
+The design should appeal to:
+- Beginners interested in technology.
+- Recent graduates.
+- Working professionals.
+- Career changers.
+- Freelancers.
+- Individuals seeking employment in the technology industry.
+- People interested in acquiring practical digital skills.
+
+## BRAND COLOURS
+
+Use the following exact colour specifications throughout the website.
+
+| Website Element | Colour | Hex Code |
+|---|---|---|
+| Main background | Navy Blue | #102D59 |
+| Headings | Golden Yellow | #F4C430 |
+| General text | White | #FFFFFF |
+| Buttons | Golden Yellow | #F4C430 |
+| Secondary background | Deep Navy | #0B1D38 |
+| Highlights | Light Blue | #78B9FF |
+| Footer background | Deep Navy | #0B1D38 |
+| Footer headings | White | #FFFFFF |
+| Footer icons | Orange | #FF8A24 |
+
+Use dark navy backgrounds for important sections, white backgrounds where visual breathing space is needed, and golden yellow for important headings, buttons and highlights.
+
+The overall appearance should be premium, clean and professional.
+
+## GENERAL DESIGN REQUIREMENTS
+
+- Create a professional navigation bar.
+- Make the website fully responsive on desktop, tablets and mobile phones.
+- Use professional typography.
+- Use modern containers and card layouts.
+- Include subtle animations and hover effects.
+- Use consistent spacing throughout.
+- Make buttons visually prominent.
+- Use rounded corners moderately.
+- Include professional technology-related photographs.
+- Use appropriate icons for services, courses, career support and benefits.
+- Ensure all pages have consistent branding.
+
+## MAIN NAVIGATION MENU
+
+Create the following navigation:
+
+1. Home
+2. About
+3. Services
+4. Traineeship
+5. Contact
+
+The Services menu should contain all 13 courses as accessible submenu items or links to their individual course detail pages.
+
+---
+
+# PAGE 1: HOME PAGE
+
+## SECTION 1: HERO SECTION
+
+Create a two-column hero section.
+
+The left container should contain the main website introduction, description and buttons.
+
+The right container should contain the academy's achievement statistics.
+
+### LEFT CONTAINER
+
+Main heading:
+
+**13 Beginner-Friendly Technology Courses. One Step Closer to Your Tech Career.**
+
+Supporting text:
+
+Discover practical, beginner-friendly training in Artificial Intelligence, Data Analysis, Software Development, Cybersecurity, UI/UX Design, Digital Marketing, Product Management and other in-demand technology fields.
+
+At MEZIRA TECH ACADEMY, we equip you with practical skills, industry-relevant knowledge and career support to help you confidently pursue opportunities in the technology industry.
+
+No previous technology experience is required. Start learning, build real-world projects and receive placement support upon completing your training.
+
+### PROGRAMME INFORMATION
+
+- Duration: Weekdays and Saturdays.
+- Learning locations: Surulere, Ibeju Lekki or Live Online.
+- Experience required: No previous experience needed.
+- Career support: Internship and employment placement support.
+
+### BUTTONS
+
+**BUTTON 1: CHAT WITH US**
+
+Function: Open WhatsApp chat with the academy.
+
+**BUTTON 2: HELP ME CHOOSE A COURSE**
+
+Function: Open WhatsApp and direct the visitor to a course advisor.
+
+WhatsApp number: 08102718528.
+
+Use the international WhatsApp format for the clickable link.
+
+### COURSE ADVISOR AVAILABILITY
+
+Display this information underneath the buttons:
+
+**Need help choosing the right course?**
+
+Our course advisors are available to guide you through our programmes and help you identify the best learning path.
+
+Monday – Friday: 9:00 AM – 4:30 PM.
+
+### RIGHT CONTAINER: ACADEMY STATISTICS
+
+Display three professional statistic cards.
+
+**350+**
+Students Trained
+
+**250+**
+Graduates Placed on Internships
+
+**5**
+Hiring Partners
+
+Use large, prominent numbers with smaller descriptive text.
+
+---
+
+## SECTION 2: OUR GRADUATES WORK AT
+
+Heading:
+
+**OUR GRADUATES WORK AT**
+
+Supporting text:
+
+Our graduates are developing their careers and gaining opportunities across different organisations in the technology industry.
+
+Display the following organisation names in a horizontal logo strip:
+
+1. Emmaco Digitals
+2. Sceptal Hub
+3. Skill2Scale
+4. Cisco
+
+Use official organisation logos where available. Do not invent alternative company logos.
+
+---
+
+## SECTION 3: FEATURED COURSES
+
+Heading:
+
+**EXPLORE OUR POPULAR COURSES**
+
+Supporting text:
+
+Start your technology journey with practical training designed to equip you with relevant skills, hands-on experience and the confidence to pursue opportunities in today's digital economy.
+
+Display three course cards in a three-column layout on desktop.
+
+Each card must contain:
+- Course image.
+- Course name.
+- Short description.
+- Duration.
+- Learning mode.
+- Tuition fee.
+- View Course button.
+
+### COURSE 1: AI MACHINE LEARNING
+
+Image placeholder: Professional artificial intelligence and machine learning illustration.
+
+Description:
+
+Learn how artificial intelligence and machine learning technologies work, how to analyse data and how to develop intelligent systems that solve real-world problems.
+
+**Duration: 20 Weeks.**
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦650,000.
+
+Button: VIEW COURSE.
+
+When clicked, display the course syllabus, learning tools and other course information.
+
+### COURSE 2: DATA ANALYSIS
+
+Image placeholder: Data analytics dashboard with charts and visualisations.
+
+Description:
+
+Develop practical data analysis skills and learn how to collect, organise, interpret and present information to support effective business decisions.
+
+Duration: 12 Weeks.
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦400,000.
+
+Button: VIEW COURSE.
+
+When clicked, display the course syllabus, learning tools and other course information.
+
+### COURSE 3: CYBERSECURITY AND ETHICAL HACKING
+
+Image placeholder: Professional cybersecurity and digital security illustration.
+
+Description:
+
+Learn how to identify digital vulnerabilities, understand security threats and apply cybersecurity techniques to protect computer systems, networks and information.
+
+**Duration: 20 Weeks.**
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦700,000.
+
+Button: VIEW COURSE.
+
+When clicked, display the course syllabus, learning tools and other course information.
+
+### EXPLORE ALL COURSES BUTTON
+
+Display a prominent button:
+
+**EXPLORE OUR COURSES**
+
+Function: Navigate to the Services page containing all 13 courses.
+
+---
+
+## COURSE APPLICATION FUNCTIONALITY
+
+Every featured course must have a button:
+
+**APPLY FOR THIS COURSE**
+
+When clicked, take the visitor to a dedicated application form.
+
+### APPLICATION FORM FIELDS
+
+1. First Name
+2. Last Name
+3. WhatsApp Number
+4. Alternative Phone Number
+5. Email Address
+6. Preferred Course
+7. When Does It Suit You?
+   - Weekdays
+   - Saturdays
+   - Online
+   - Other
+8. Preferred Learning Location
+   - Surulere
+   - Ibeju Lekki
+   - Online
+9. How Did You Hear About Us? (Optional)
+
+Include a button:
+
+**SUBMIT APPLICATION**
+
+### FORM FUNCTIONALITY
+
+- All required fields must be validated.
+- The preferred course should automatically display the course selected by the visitor.
+- After submission, prepare the submitted information in a readable WhatsApp message.
+- Open WhatsApp with the application information addressed to the academy's WhatsApp number.
+- Display a confirmation message explaining that the visitor should send the prepared WhatsApp message to complete the enquiry.
+
+Do not present the form as successfully delivered unless the WhatsApp message has actually been sent.
+
+---
+
+## SECTION 4: WHAT HAPPENS AFTER YOU APPLY?
+
+Heading:
+
+**WHAT HAPPENS AFTER YOU APPLY?**
+
+Supporting text:
+
+Starting your technology journey with us is simple. Our team will guide you through every step, from your first enquiry to the beginning of your training.
+
+Display three separate cards.
+
+### STEP 1: WE CONTACT YOU
+
+Once you submit your application, our course advisor will contact you to discuss your interests, answer your questions and help you understand the programme you have selected.
+
+### STEP 2: CONFIRM YOUR LOCATION
+
+We will confirm your preferred learning location and discuss the available training arrangements, whether you choose our Surulere campus, Ibeju Lekki location or online learning.
+
+### STEP 3: GET READY TO START
+
+After confirming your programme and learning arrangements, we will guide you through the next steps and provide the information you need to prepare for your training.
+
+---
+
+## SECTION 5: FREQUENTLY ASKED QUESTIONS
+
+Heading:
+
+**FREQUENTLY ASKED QUESTIONS**
+
+Use an accordion layout where visitors click a question to reveal its answer.
+
+**1. Do I need previous technology experience to enrol?**
+
+No. Our programmes include beginner-friendly courses designed to help individuals develop practical technology skills, even without previous professional experience.
+
+**2. Where is MEZIRA TECH ACADEMY located?**
+
+We operate from No. 39 Surulere, Lagos, and No. 20A Ibeju Lekki, Lagos. We also provide online learning options.
+
+**3. Can I learn online?**
+
+Yes. Selected programmes are available through online learning arrangements.
+
+**4. How do I choose the right course?**
+
+You can explore our available courses or contact our course advisor through WhatsApp for assistance.
+
+**5. Do you provide internship opportunities?**
+
+Yes. Our academy provides internship placement support for graduates.
+
+**6. Will I receive a certificate?**
+
+Yes. Students receive a certificate upon successful completion of their programme.
+
+**7. How do I apply?**
+
+Select your preferred course, click the Apply button and complete the application form.
+
+**8. Can I speak with someone before registering?**
+
+Yes. You can contact our course advisor through WhatsApp.
+
+### WHATSAPP SUPPORT BUTTON
+
+Button text:
+
+**ASK US ON WHATSAPP**
+
+Function: Open a WhatsApp conversation with the academy.
+
+---
+
+# PAGE 2: ABOUT US
+
+## SECTION 1: ABOUT MEZIRA TECH ACADEMY
+
+Create a professional About page from scratch.
+
+Use a two-column layout.
+
+Left container: About text.
+
+Right container: Large professional photograph of a modern technology training academy.
+
+Image requirements:
+- Modern computer training environment.
+- Students working on computers.
+- Professional technology instructor.
+- Clean and organised classroom.
+- Contemporary learning environment.
+
+### MAIN HEADING
+
+**ABOUT MEZIRA TECH ACADEMY**
+
+### SUBHEADING
+
+**Building Skills. Creating Opportunities. Shaping the Future of Technology.**
+
+### ABOUT DESCRIPTION
+
+MEZIRA TECH ACADEMY is a technology training institution established on October 12, 2023, with a commitment to equipping individuals with relevant digital skills and preparing them for opportunities in the technology industry.
+
+Since its establishment, the academy has experienced massive growth, creating opportunities for individuals to acquire practical knowledge, develop professional skills and explore careers in various technology fields.
+
+Located at No. 39 Surulere, Lagos, and No. 20A Ibeju Lekki, Lagos, MEZIRA TECH ACADEMY provides accessible learning opportunities through campus-based and online training programmes.
+
+Our programmes cover different areas of technology, including Artificial Intelligence, Data Analysis, Software Development, Cybersecurity, Product Design, Digital Marketing and other emerging technology disciplines.
+
+Beyond classroom learning, we focus on practical experience, career preparation, mentorship and internship placement support.
+
+We believe that technology education should go beyond learning theory. Students should acquire practical skills, develop meaningful projects and receive the guidance needed to transition into the professional world.
+
+At MEZIRA TECH ACADEMY, our goal is to make technology education accessible, practical and career-focused.
+
+### ACADEMY INFORMATION CARDS
+
+Established: October 12, 2023.
+
+Locations:
+- No. 39 Surulere, Lagos.
+- No. 20A Ibeju Lekki, Lagos.
+
+Students Trained: 350+.
+
+Graduates Placed on Internships: 250+.
+
+Hiring Partners: 5.
+
+### OUR MISSION
+
+To provide practical, accessible and industry-relevant technology education that equips individuals with the skills, experience and confidence needed to pursue meaningful careers in the digital economy.
+
+### OUR VISION
+
+To become a recognised technology training institution that develops skilled professionals, encourages innovation and creates pathways to employment opportunities within the technology industry.
+
+### OUR APPROACH
+
+**Practical Learning**
+
+We emphasise hands-on training and practical exercises that help students understand how technology is applied in real-world situations.
+
+**Career Development**
+
+We support students with career preparation, mentorship, portfolio development and professional guidance.
+
+**Accessible Education**
+
+We provide campus-based and online learning options to accommodate different learning preferences.
+
+**Industry Preparation**
+
+Our training approach focuses on developing relevant skills and preparing students for opportunities in the technology industry.
+
+### CALL TO ACTION
+
+Heading:
+
+**YOUR TECHNOLOGY JOURNEY STARTS HERE.**
+
+Description:
+
+Whether you are beginning your career, changing professions or developing new digital skills, MEZIRA TECH ACADEMY provides a learning environment designed to help you move forward.
+
+Buttons:
+- EXPLORE OUR COURSES
+- SPEAK WITH AN ADVISOR
+
+---
+
+# PAGE 3: SERVICES / COURSES PAGE
+
+## SECTION 1: EXPLORE ALL OUR COURSES
+
+Main heading:
+
+**EXPLORE OUR TECHNOLOGY TRAINING PROGRAMMES**
+
+Supporting text:
+
+Discover practical technology courses designed to equip you with relevant skills, hands-on experience and the knowledge needed to explore opportunities in today's digital world.
+
+Create 13 individual course cards.
+
+Each card must contain:
+1. Course image.
+2. Course title.
+3. Short course description.
+4. What students can do with the skill.
+5. Possible job opportunities.
+6. Duration.
+7. Campus / Online availability.
+8. Tuition fee.
+9. View Course button.
+10. Apply for This Course button.
+11. Chat with an Advisor button.
+
+Use a clean, professional grid layout.
+
+### COURSE 1: AI MACHINE LEARNING
+
+Image placeholder: Artificial intelligence, machine learning and predictive analytics.
+
+Description:
+
+Learn how to develop intelligent systems, understand machine learning concepts and use data to create solutions that support automation and decision-making.
+
+What You Will Be Able To Do:
+
+- Understand machine learning concepts.
+- Prepare and analyse datasets.
+- Develop basic predictive models.
+- Work with artificial intelligence applications.
+- Apply machine learning techniques to practical problems.
+
+Possible Career Opportunities:
+
+- Junior Machine Learning Engineer.
+- AI Developer.
+- Data Science Assistant.
+- Machine Learning Analyst.
+- AI Research Assistant.
+
+**Duration: 20 Weeks.**
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦650,000.
+
+Suggested Tools: Python, Jupyter Notebook, Google Colab, NumPy, Pandas, Scikit-learn and TensorFlow.
+
+### COURSE 2: DATA ANALYSIS
+
+Image placeholder: Data analyst working with charts and dashboards.
+
+Description:
+
+Develop the ability to transform raw information into meaningful insights through data collection, cleaning, analysis and visualisation.
+
+What You Will Be Able To Do:
+
+- Collect and organise data.
+- Clean and prepare datasets.
+- Analyse information.
+- Create reports and dashboards.
+- Present data-driven insights.
+
+Possible Career Opportunities:
+
+- Data Analyst.
+- Business Intelligence Analyst.
+- Reporting Analyst.
+- Research Analyst.
+- Junior Data Consultant.
+
+Duration: 12 Weeks.
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦400,000.
+
+Suggested Tools: Microsoft Excel, SQL, Power BI, Python, Pandas and Tableau.
+
+### COURSE 3: CYBERSECURITY AND ETHICAL HACKING
+
+Image placeholder: Cybersecurity professional monitoring digital security systems.
+
+Description:
+
+Understand how digital systems are protected, identify security weaknesses and learn ethical techniques for assessing and improving cybersecurity.
+
+What You Will Be Able To Do:
+
+- Understand cybersecurity principles.
+- Identify common security vulnerabilities.
+- Perform authorised security assessments.
+- Understand network security.
+- Apply basic security protection techniques.
+
+Possible Career Opportunities:
+
+- Junior Cybersecurity Analyst.
+- Security Operations Centre Analyst.
+- Ethical Hacking Trainee.
+- Information Security Assistant.
+- Vulnerability Assessment Analyst.
+
+**Duration: 20 Weeks.**
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦700,000.
+
+Suggested Tools: Kali Linux, Wireshark, Nmap, VirtualBox, Burp Suite Community Edition and Metasploit.
+
+### COURSE 4: UI/UX PRODUCT DESIGN WITH AI
+
+Image placeholder: Professional UI/UX designer working on digital interface designs.
+
+Description:
+
+Learn how to design attractive, accessible and user-friendly digital products while exploring how artificial intelligence can support the design process.
+
+What You Will Be Able To Do:
+
+- Conduct user research.
+- Create user personas.
+- Design wireframes.
+- Develop interactive prototypes.
+- Understand user experience principles.
+- Create professional interface designs.
+
+Possible Career Opportunities:
+
+- UI Designer.
+- UX Designer.
+- Product Designer.
+- UX Research Assistant.
+- Digital Interface Designer.
+
+Duration: 8 Weeks.
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦350,000.
+
+Suggested Tools: Figma, FigJam, Canva, Adobe Illustrator and AI-assisted design tools.
+
+### COURSE 5: AI-POWERED FULL STACK DEVELOPMENT
+
+Image placeholder: Full-stack developer working with frontend and backend interfaces.
+
+Description:
+
+Learn how to develop complete web applications by combining frontend interfaces, backend systems, databases and AI-powered development tools.
+
+What You Will Be Able To Do:
+
+- Build responsive websites.
+- Develop frontend interfaces.
+- Create backend applications.
+- Connect applications to databases.
+- Integrate APIs.
+- Explore AI-assisted development.
+
+Possible Career Opportunities:
+
+- Full Stack Developer.
+- Web Application Developer.
+- Junior Software Developer.
+- Frontend Developer.
+- Backend Developer.
+
+Duration: 16 Weeks.
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦600,000.
+
+Suggested Tools: HTML, CSS, JavaScript, React, Node.js, Git, GitHub and database tools.
+
+### COURSE 6: DIGITAL MARKETING WITH AI
+
+Image placeholder: Digital marketer analysing online campaign performance.
+
+Description:
+
+Develop digital marketing skills and learn how to use artificial intelligence to support content creation, advertising, audience engagement and campaign optimisation.
+
+What You Will Be Able To Do:
+
+- Develop digital marketing strategies.
+- Manage social media campaigns.
+- Create marketing content.
+- Understand SEO.
+- Analyse marketing performance.
+- Explore AI-assisted marketing.
+
+Possible Career Opportunities:
+
+- Digital Marketing Specialist.
+- Social Media Manager.
+- SEO Assistant.
+- Content Strategist.
+- Digital Advertising Assistant.
+
+Duration: 5 Weeks.
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦200,000.
+
+Suggested Tools: Canva, Google Analytics, Meta Business Suite, Google Ads, ChatGPT and email marketing platforms.
+
+### COURSE 7: FRONTEND DEVELOPMENT WITH AI
+
+Image placeholder: Frontend developer designing a modern website interface.
+
+Description:
+
+Learn how to create responsive and interactive websites using modern frontend development technologies and AI-assisted coding tools.
+
+What You Will Be Able To Do:
+
+- Build website layouts.
+- Create responsive interfaces.
+- Work with HTML, CSS and JavaScript.
+- Develop interactive web pages.
+- Use modern frontend development tools.
+
+Possible Career Opportunities:
+
+- Frontend Developer.
+- Junior Web Developer.
+- Website Developer.
+- UI Developer.
+- Web Design Assistant.
+
+Duration: 8 Weeks.
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦450,000.
+
+Suggested Tools: HTML, CSS, JavaScript, React, Visual Studio Code, GitHub and AI coding assistants.
+
+### COURSE 8: AI ENGINEERING
+
+Image placeholder: AI engineer working with intelligent systems and automation.
+
+Description:
+
+Explore the development and application of artificial intelligence systems, including intelligent applications, automation and AI-powered solutions.
+
+What You Will Be Able To Do:
+
+- Understand AI engineering principles.
+- Work with AI models.
+- Explore machine learning workflows.
+- Build AI-powered applications.
+- Understand AI APIs and integrations.
+
+Possible Career Opportunities:
+
+- Junior AI Engineer.
+- AI Application Developer.
+- AI Automation Specialist.
+- AI Solutions Assistant.
+- Machine Learning Associate.
+
+Duration: 20 Weeks.
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦600,000.
+
+Suggested Tools: Python, Jupyter Notebook, Google Colab, TensorFlow, PyTorch and AI APIs.
+
+### COURSE 9: CYBERSECURITY
+
+Image placeholder: Digital security analyst and network protection illustration.
+
+Description:
+
+Learn the fundamentals of protecting computer systems, networks and digital information against security threats and unauthorised access.
+
+What You Will Be Able To Do:
+
+- Understand security principles.
+- Identify common cyber threats.
+- Learn network security fundamentals.
+- Apply basic security practices.
+- Understand security monitoring.
+
+Possible Career Opportunities:
+
+- Cybersecurity Analyst.
+- IT Security Assistant.
+- SOC Analyst Trainee.
+- Information Security Assistant.
+- Network Security Assistant.
+
+Duration: 8 Weeks.
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦400,000.
+
+Suggested Tools: Kali Linux, Wireshark, Nmap, VirtualBox and security monitoring tools.
+
+### COURSE 10: BACKEND DEVELOPMENT WITH PYTHON AND AI
+
+Image placeholder: Backend developer working with Python code and databases.
+
+Description:
+
+Learn how to develop the server-side components of web applications using Python, databases, APIs and AI-assisted development tools.
+
+What You Will Be Able To Do:
+
+- Write Python programmes.
+- Develop backend applications.
+- Build and manage APIs.
+- Connect applications to databases.
+- Understand server-side programming.
+- Explore AI integration.
+
+Possible Career Opportunities:
+
+- Python Developer.
+- Backend Developer.
+- Junior Software Engineer.
+- API Developer.
+- Application Developer.
+
+Duration: 8 Weeks.
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦350,000.
+
+Suggested Tools: Python, Django, Flask, FastAPI, PostgreSQL, GitHub and Visual Studio Code.
+
+### COURSE 11: CLOUD AND DEVOPS ENGINEERING (AWS)
+
+Image placeholder: Cloud infrastructure and DevOps engineering environment.
+
+Description:
+
+Understand cloud computing, infrastructure management and modern software deployment processes using cloud technologies and DevOps practices.
+
+What You Will Be Able To Do:
+
+- Understand cloud computing.
+- Work with AWS services.
+- Understand deployment processes.
+- Explore infrastructure management.
+- Learn automation and DevOps principles.
+
+Possible Career Opportunities:
+
+- Cloud Support Associate.
+- Junior DevOps Engineer.
+- Cloud Operations Assistant.
+- AWS Support Associate.
+- Infrastructure Support Technician.
+
+Duration: 12 Weeks.
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦550,000.
+
+Suggested Tools: AWS, Linux, Git, GitHub, Docker, Jenkins and Terraform.
+
+### COURSE 12: VISUAL AND GRAPHIC DESIGN WITH AI
+
+Image placeholder: Graphic designer working on professional visual content.
+
+Description:
+
+Develop creative design skills and learn how to create professional visual content using modern graphic design software and AI-assisted creative tools.
+
+What You Will Be Able To Do:
+
+- Create visual designs.
+- Develop brand identities.
+- Design marketing materials.
+- Create social media graphics.
+- Work with typography and colour.
+- Explore AI-assisted visual creation.
+
+Possible Career Opportunities:
+
+- Graphic Designer.
+- Visual Designer.
+- Brand Designer.
+- Social Media Designer.
+- Creative Design Assistant.
+
+Duration: 8 Weeks.
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦330,000.
+
+Suggested Tools: Adobe Photoshop, Illustrator, Canva, Figma and AI-assisted design tools.
+
+### COURSE 13: PRODUCT MANAGEMENT WITH AI
+
+Image placeholder: Product manager collaborating with a technology team.
+
+Description:
+
+Learn how to plan, manage and develop digital products while using artificial intelligence to support research, decision-making and product development.
+
+What You Will Be Able To Do:
+
+- Understand product development.
+- Conduct product research.
+- Develop product roadmaps.
+- Prioritise product features.
+- Understand user needs.
+- Work with cross-functional teams.
+
+Possible Career Opportunities:
+
+- Associate Product Manager.
+- Product Management Assistant.
+- Product Operations Associate.
+- Junior Product Analyst.
+- Product Research Assistant.
+
+Duration: 8 Weeks.
+
+Learning Mode: Campus / Online.
+
+Tuition Fee: ₦350,000.
+
+Suggested Tools: Jira, Trello, Notion, Figma, Miro and AI productivity tools.
+
+---
+
+## INDIVIDUAL COURSE DETAIL PAGES
+
+Every course card must have a functional VIEW COURSE button.
+
+When clicked, open a dedicated course detail page or course detail view.
+
+Each course detail page must contain:
+
+1. Course title.
+2. Large course image.
+3. Professional course introduction.
+4. What students will learn.
+5. Detailed syllabus.
+6. Recommended learning tools.
+7. Course duration.
+8. Learning dates and timetable information.
+9. Tuition fee.
+10. Learning level.
+11. Who the course is designed for.
+12. Learning location.
+13. Frequently asked questions.
+14. Next cohort information.
+15. Apply for This Course button.
+16. Chat with an Advisor button.
+
+### LEARNING LEVEL
+
+Display the appropriate beginner, intermediate or advanced level based on the academy's approved curriculum.
+
+Do not assume that every course has the same entry level.
+
+### WHO IS THIS COURSE FOR?
+
+Include relevant audiences such as:
+
+- Beginners.
+- Recent graduates.
+- Career changers.
+- Freelancers.
+- Working professionals.
+- Entrepreneurs.
+- Individuals seeking technology careers.
+
+Tailor the audience to each course.
+
+### NEXT COHORT BUTTON
+
+Button text:
+
+**ASK ABOUT THE NEXT COHORT**
+
+Function: Open WhatsApp and direct the visitor to the academy's course advisor.
+
+Do not invent cohort dates. Display dates only when supplied by the academy.
+
+### APPLY BUTTON
+
+Button text:
+
+**APPLY FOR THIS COURSE**
+
+Function: Open the course application form.
+
+---
+
+## COURSE APPLICATION FORM
+
+Use the following fields:
+
+1. First Name.
+2. Last Name.
+3. WhatsApp Number.
+4. Alternative Number.
+5. Email Address.
+6. Preferred Course.
+7. Preferred Location.
+   - Surulere.
+   - Ibeju Lekki.
+   - Online.
+8. When Does It Suit You?
+9. How Did You Hear About Us?
+
+Button:
+
+**SUBMIT APPLICATION**
+
+After submission, generate a WhatsApp message containing the submitted information and open the academy's WhatsApp conversation.
+
+---
+
+# SERVICE PAGE SECTION 2: WHAT HAPPENS AFTER YOU APPLY?
+
+Heading:
+
+**WHAT HAPPENS AFTER YOU APPLY?**
+
+Subheading:
+
+Your journey with MEZIRA TECH ACADEMY begins with a simple application process designed to make your transition into technology education smooth and straightforward.
+
+Create three separate cards.
+
+### 1. WE CONTACT YOU USING OUR COURSE ADVISOR
+
+After receiving your application, our course advisor will reach out to understand your interests, discuss your selected programme and provide guidance on the next steps.
+
+### 2. CONFIRM YOUR LOCATION
+
+We work with you to confirm your preferred learning location, whether at our Surulere campus, Ibeju Lekki location or through online learning.
+
+### 3. GET YOU READY TO START
+
+Once your programme and learning arrangements are confirmed, we guide you through the necessary preparations so you can begin your training confidently.
+
+---
+
+# SERVICE PAGE SECTION 3: WE ALSO PROVIDE YOU WITH
+
+Heading:
+
+**MORE THAN JUST TECHNOLOGY TRAINING**
+
+Supporting text:
+
+At MEZIRA TECH ACADEMY, we understand that acquiring technical knowledge is only one part of building a successful career. That is why we provide additional career development services to help prepare our students for professional opportunities.
+
+Create four individual service cards.
+
+### 1. PORTFOLIO, CV AND LINKEDIN OPTIMISATION
+
+We help you present your skills and experience professionally through portfolio development, CV improvement, LinkedIn optimisation and professional headshot support. We also assist with setting up your Upwork and Fiverr profiles.
+
+### 2. APTITUDE TEST AND INTERVIEW TRAINING
+
+Prepare for professional assessments and recruitment processes through aptitude test practice, interview preparation and guidance on presenting your abilities confidently.
+
+### 3. INTERNSHIP PLACEMENT
+
+Gain valuable workplace exposure through internship placement opportunities designed to help you develop practical experience and understand professional working environments.
+
+### 4. HELP SECURE A JOB THROUGH OUR PARTNER COMPANIES
+
+We provide career guidance and introduce qualified graduates to employment opportunities through our partner companies.
+
+---
+
+# SERVICE PAGE SECTION 4: CAREER SUPPORT
+
+Heading:
+
+**CAREER SUPPORT**
+
+Subheading:
+
+**The Steps That Help Launch Your Technology Career.**
+
+Supporting text:
+
+Our career support programme is designed to help you move beyond classroom learning and prepare for professional opportunities. From mentorship to internship experience, we provide guidance throughout your career development journey.
+
+Create four separate containers within one section.
+
+### 1. A GUARANTEED 2-MONTH INTERNSHIP
+
+Gain practical workplace exposure through a two-month internship programme designed to help you apply your technical knowledge, develop professional confidence and gain relevant experience.
+
+### 2. EXECUTIVE MENTORSHIP
+
+Receive guidance and professional insights from experienced mentors who can help you understand industry expectations, improve your professional development and navigate your career journey.
+
+### 3. INTERVIEW TRAINING
+
+Develop the confidence to participate in recruitment processes through practical interview preparation, mock interviews and professional communication guidance.
+
+### 4. CV AND LINKEDIN MAKEOVER
+
+Present yourself professionally with an improved CV and optimised LinkedIn profile that showcase your skills, projects, experience and career interests.
+
+---
+
+# SERVICE PAGE SECTION 5: EVERYONE
+
+Main heading:
+
+**EVERYONE**
+
+Subheading:
+
+**WHAT EVERY STUDENT GETS**
+
+Display seven benefits using individual icon cards.
+
+### 1. CERTIFICATE
+
+Receive a certificate upon successful completion of your training programme.
+
+### 2. PORTFOLIO OF REAL PROJECTS
+
+Build a professional portfolio showcasing practical projects that demonstrate your knowledge and abilities.
+
+### 3. CAREER GUIDANCE AND JOB ALERTS
+
+Access career guidance and information about relevant employment opportunities to support your professional development.
+
+### 4. CV AND LINKEDIN OPTIMISATION + HEADSHOT
+
+Get assistance with presenting your professional identity through an improved CV, optimised LinkedIn profile and headshot support.
+
+### 5. INTERVIEW TRAINING
+
+Prepare for employment opportunities through interview coaching, mock interviews and practical guidance.
+
+### 6. EXECUTIVE MENTORSHIP
+
+Receive professional guidance and mentorship to support your career growth and development.
+
+### 7. TWO-MONTH INTERNSHIP
+
+Gain practical workplace experience through the academy's two-month internship programme.
+
+---
+
+# SERVICE PAGE SECTION 6: HOW IT WORKS
+
+Heading:
+
+**HOW IT WORKS**
+
+Subheading:
+
+**HOW YOU GO FROM COURSE TO CAREER**
+
+Display five steps in a horizontal timeline on desktop and a vertical timeline on mobile.
+
+### STEP 1: LEARN
+
+Develop your technical knowledge through structured lessons, practical exercises and instructor guidance.
+
+### STEP 2: GET READY
+
+Prepare for professional opportunities by developing your CV, building your portfolio and improving your professional profile.
+
+### STEP 3: PRACTICE
+
+Strengthen your confidence through practical exercises, mock interviews, coaching and career preparation.
+
+### STEP 4: GET EXPERIENCE
+
+Apply your knowledge in practical working environments and develop valuable professional experience through internship opportunities.
+
+### STEP 5: GET HIRED
+
+Present your skills through a strong portfolio, professional guidance and connections to opportunities through our partner network.
+
+---
+
+## SERVICE PAGE FREQUENTLY ASKED QUESTIONS
+
+**1. Are the courses suitable for beginners?**
+
+Yes. Several of our programmes are designed to accommodate individuals who are new to technology.
+
+**2. Do you offer campus and online training?**
+
+Yes. Our courses offer campus and online learning options.
+
+**3. Will I work on practical projects?**
+
+Our training approach includes practical learning and project development.
+
+**4. Do you provide career support after training?**
+
+Yes. We provide career guidance, CV and LinkedIn optimisation, interview training and internship placement support.
+
+**5. Do students receive certificates?**
+
+Yes. Students receive certificates upon successful completion of their programmes.
+
+**6. How can I apply?**
+
+Visit the course you are interested in, select Apply for This Course and complete the application form.
+
+**7. How can I find out about upcoming cohorts?**
+
+Contact our course advisor through WhatsApp for information about upcoming cohorts.
+
+---
+
+# PAGE 4: TRAINEESHIP
+
+## SECTION 1: ABOUT THE MEZIRA TECH ACADEMY TRAINEESHIP PROGRAMME
+
+Heading:
+
+**TURN YOUR INTEREST IN TECHNOLOGY INTO A CAREER.**
+
+Subheading:
+
+**Learn. Build. Gain Experience. Get Career-Ready.**
+
+Description:
+
+The MEZIRA TECH ACADEMY traineeship programme is designed to help individuals acquire practical technology skills, develop real-world experience and prepare for employment opportunities.
+
+We understand that starting a career in technology can feel challenging, especially when you do not have previous experience. Our programme provides structured training, practical projects, professional mentorship and career development support to help you take the next step.
+
+Through intensive learning, project development and internship opportunities, we aim to prepare our trainees for the demands of the technology industry.
+
+### JOB GUARANTEE PROGRAMME
+
+Our traineeship pathway includes structured career preparation and a six-month job guarantee programme as specified by the academy.
+
+The programme combines technical training, practical projects, professional mentorship and employment preparation to help participants develop the skills and experience required for career opportunities.
+
+Employment outcomes and eligibility should be governed by the academy's official programme terms and conditions.
+
+### OUR LOCATIONS
+
+**SURULERE CAMPUS**
+
+No. 39 Surulere, Lagos, Nigeria.
+
+**IBEJU LEKKI CAMPUS**
+
+No. 20A Ibeju Lekki, Lagos, Nigeria.
+
+**ONLINE LEARNING**
+
+Students can also participate through the academy's online learning arrangement.
+
+### HOW ONLINE CLASSES WORK
+
+Our online learning arrangement is designed to make technology education accessible to students who prefer learning remotely.
+
+The online learning experience should include:
+
+- Recorded class sessions for learning and revision.
+- Course notes and learning materials.
+- Practical exercises and assignments.
+- Recommended software and tools.
+- Access to relevant course resources.
+
+Use this section to display three small visual cards representing recorded lessons, course notes and practical learning materials.
+
+---
+
+## SECTION 2: FEATURED TRAINEESHIP COURSE
+
+Heading:
+
+**OUR FEATURED TRAINEESHIP COURSE**
+
+Course name:
+
+**CYBERSECURITY AND ETHICAL HACKING**
+
+Image placeholder:
+
+Large professional cybersecurity photograph showing a security analyst working with computer systems.
+
+Description:
+
+Develop the knowledge and practical skills required to understand digital security, identify vulnerabilities and protect computer systems and networks.
+
+Our Cybersecurity and Ethical Hacking traineeship programme introduces students to essential cybersecurity concepts, network protection, security assessment and ethical security practices.
+
+### PROGRAMME DETAILS
+
+Duration: 20 Weeks.
+
+Tuition Fee: ₦700,000.
+
+Learning Locations:
+- No. 39 Surulere, Lagos, Nigeria.
+- No. 20A Ibeju Lekki, Lagos, Nigeria.
+- Online Learning.
+
+### COURSE SYLLABUS
+
+Display the syllabus in an organised accordion or module layout.
+
+**MODULE 1: INTRODUCTION TO CYBERSECURITY**
+
+- Understanding cybersecurity.
+- Types of cyber threats.
+- Information security principles.
+- Introduction to ethical hacking.
+
+**MODULE 2: COMPUTER NETWORKING FUNDAMENTALS**
+
+- Network concepts.
+- Network protocols.
+- IP addressing.
+- Network devices.
+- Network security fundamentals.
+
+**MODULE 3: LINUX FUNDAMENTALS**
+
+- Introduction to Linux.
+- Linux commands.
+- File management.
+- User permissions.
+- System administration basics.
+
+**MODULE 4: NETWORK SECURITY**
+
+- Network monitoring.
+- Network vulnerabilities.
+- Firewall concepts.
+- Security protocols.
+- Network protection.
+
+**MODULE 5: ETHICAL HACKING FUNDAMENTALS**
+
+- Ethical hacking principles.
+- Authorised security assessments.
+- Vulnerability identification.
+- Security testing methodology.
+- Responsible disclosure.
+
+**MODULE 6: SECURITY TOOLS AND PRACTICAL LABS**
+
+- Introduction to Wireshark.
+- Introduction to Nmap.
+- Kali Linux fundamentals.
+- Virtual laboratory environments.
+- Practical security exercises.
+
+**MODULE 7: WEB APPLICATION SECURITY**
+
+- Common web vulnerabilities.
+- Web application security.
+- Secure authentication.
+- Basic security testing.
+
+**MODULE 8: SECURITY REPORTING AND CAREER PREPARATION**
+
+- Security documentation.
+- Vulnerability reporting.
+- Practical project development.
+- Portfolio preparation.
+- Career preparation.
+
+### RECOMMENDED TOOLS
+
+Display the following tools in a horizontal scrolling container.
+
+1. Kali Linux.
+2. Wireshark.
+3. Nmap.
+4. VirtualBox.
+5. Burp Suite Community Edition.
+6. Metasploit.
+
+Use the corresponding software logos or icons where possible.
+
+### BUTTONS
+
+Button 1: CHAT WITH AN ADVISOR.
+
+Function: Open WhatsApp.
+
+Button 2: APPLY FOR THE NEXT COHORT.
+
+Function: Open WhatsApp and direct the visitor to the academy's course advisor.
+
+---
+
+## SECTION 3: BEGINNER WELCOME SECTION
+
+Create a two-column section.
+
+Left container: Welcome message and programme introduction.
+
+Right container: Admission requirements.
+
+### LEFT CONTAINER
+
+Heading:
+
+**YOUR FUTURE IN TECHNOLOGY STARTS HERE.**
+
+Subheading:
+
+**Are you ready to acquire a technology skill and build a career in the digital world?**
+
+Welcome text:
+
+Welcome to MEZIRA TECH ACADEMY.
+
+If you have been interested in technology but are unsure where to begin, our traineeship programme provides a structured pathway to help you get started.
+
+You do not need years of professional experience to begin developing your future in technology. What matters is your willingness to learn, your commitment to practising and your readiness to grow.
+
+Our programme combines intensive technical training, practical projects, career development and internship experience to help you build a strong foundation.
+
+Over the course of your journey, you will develop relevant skills, work on real projects, receive professional guidance and prepare for employment opportunities.
+
+With our structured 12-month career development pathway, you can progress from learning the fundamentals to building a professional portfolio and preparing to enter the workforce.
+
+Take the first step today. Your technology career can begin with the right training, guidance and commitment.
+
+### RIGHT CONTAINER
+
+Heading:
+
+**WHAT YOU NEED TO ENROL**
+
+Supporting text:
+
+To participate in our traineeship programme, applicants are expected to meet the following requirements.
+
+Display four requirement cards.
+
+**1. EDUCATIONAL QUALIFICATION**
+
+Applicants should possess any of the following:
+
+- SSCE.
+- NECO.
+- GCE.
+
+**2. BASIC COMPUTER SKILLS**
+
+Applicants should have basic computer knowledge and the ability to perform simple computer operations.
+
+**3. AVAILABILITY**
+
+Applicants must be available three days every week for six months to participate in the training programme.
+
+**4. APTITUDE TEST AND INTERVIEW**
+
+Applicants are required to pass the academy's aptitude test and interview at the Surulere campus.
+
+### WHATSAPP BUTTON
+
+Button text:
+
+**DOUBTING YOUR QUALIFICATION? ASK AN ADVISOR.**
+
+Function: Open WhatsApp and direct the visitor to the academy's course advisor.
+
+---
+
+## SECTION 4: HOW TO GET YOUR TECH JOURNEY DONE IN 12 MONTHS
+
+Heading:
+
+**HOW TO COMPLETE YOUR TECH JOURNEY IN 12 MONTHS**
+
+Supporting text:
+
+Our structured development pathway is designed to take you from learning essential technology skills to gaining practical experience and preparing for employment opportunities.
+
+Create three large containers arranged horizontally.
+
+### 1. LEARN | MONTHS 1–6
+
+Spend the first six months developing your technical skills through intensive training in your chosen course.
+
+Training takes place three days every week and includes practical lessons, assignments and career development activities.
+
+### 2. BUILD | PRACTICAL PROJECT DEVELOPMENT
+
+Work with our team on real projects designed to solve practical problems.
+
+Apply what you have learned, improve your technical abilities and develop a professional portfolio that demonstrates your experience and capabilities.
+
+### 3. GRADUATION AND GET HIRED | CAREER TRANSITION
+
+Prepare for employment through CV development, portfolio improvement and interview preparation.
+
+We also provide introductions to our partner companies to help connect qualified graduates with potential employment opportunities.
+
+---
+
+## SECTION 5: THINGS YOU NEED TO GET HIRED
+
+Heading:
+
+**THINGS YOU NEED TO GET HIRED**
+
+Supporting text:
+
+Getting into the technology industry requires more than technical knowledge. Our traineeship programme focuses on developing the skills, experience and professional connections that can help prepare you for employment.
+
+Display eight individual cards.
+
+### 1. INDUSTRY-RELEVANT CURRICULUM
+
+Learn through structured course content designed to develop skills relevant to your chosen technology field.
+
+### 2. REAL PROJECT EXPERIENCE
+
+Build practical experience by working on projects that allow you to apply your knowledge and demonstrate your abilities.
+
+### 3. EXPERT MENTORS
+
+Receive professional guidance and insights from mentors who can support your technical and career development.
+
+### 4. CAREER COACHING
+
+Get guidance on career planning, professional development and preparing for employment opportunities.
+
+### 5. INDUSTRY CONNECTIONS
+
+Benefit from exposure to industry networks and introductions to opportunities through our partner connections.
+
+### 6. INTERVIEW TRAINING
+
+Develop your confidence through interview preparation, mock interviews and professional communication practice.
+
+### 7. SIX-MONTH JOB GUARANTEE
+
+Our programme includes a six-month job guarantee arrangement, subject to the academy's official eligibility requirements and programme terms.
+
+### 8. ONGOING GROWTH
+
+Continue developing your professional abilities through learning, mentorship and career development opportunities.
+
+---
+
+## SECTION 6: HOW TO JOIN THE TRAINEESHIP
+
+Heading:
+
+**HOW TO JOIN THE MEZIRA TECH ACADEMY TRAINEESHIP**
+
+Supporting text:
+
+Joining our traineeship programme is a straightforward process. Follow these steps to begin your journey.
+
+Create six numbered steps.
+
+### 1. APPLY
+
+Complete the application form with your personal information and programme details.
+
+### 2. GET ASSESSED
+
+Participate in the academy's assessment process, including the required aptitude test and interview.
+
+### 3. GET ADMITTED
+
+Once you successfully complete the assessment process, receive guidance on your admission and programme arrangements.
+
+### 4. GET STARTED
+
+Begin your training, participate in practical lessons and develop the skills required for your chosen technology career.
+
+### 5. GET A JOB
+
+Progress through practical project development, internship experience and career preparation as you work towards employment opportunities.
+
+### 6. BUILD YOUR FUTURE
+
+Continue developing your professional skills and growing your career within the technology industry.
+
+### BUTTONS
+
+Button 1:
+
+**APPLY FOR THE NEXT COHORT**
+
+Function: Open the traineeship application form.
+
+Button 2:
+
+**CHAT WITH AN ADVISOR**
+
+Function: Open WhatsApp.
+
+---
+
+## TRAINEESHIP APPLICATION FORM
+
+Create a separate, professional application page.
+
+Heading:
+
+**APPLY FOR THE MEZIRA TECH ACADEMY TRAINEESHIP**
+
+Supporting text:
+
+Take the first step towards developing your technology skills and building a career in the digital industry.
+
+### APPLICATION FIELDS
+
+1. First Name.
+2. Last Name.
+3. Email Address.
+4. WhatsApp Number.
+5. Alternative Phone Number.
+6. Street Address.
+7. City.
+8. Country.
+
+Include a clearly visible button:
+
+**SUBMIT APPLICATION**
+
+### FORM FUNCTIONALITY
+
+- Validate all required fields.
+- Collect the visitor's information.
+- Format the submitted information into a WhatsApp message.
+- Open WhatsApp with the message addressed to 08102718528 in international format.
+- Display instructions asking the visitor to send the prepared message.
+- Provide a confirmation message explaining the next step.
+
+---
+
+# PAGE 5: CONTACT PAGE
+
+## SECTION 1: CONTACT INTRODUCTION
+
+Heading:
+
+**GET IN TOUCH WITH MEZIRA TECH ACADEMY**
+
+Subheading:
+
+**We Are Ready to Help You Begin Your Technology Journey.**
+
+Description:
+
+Have questions about our courses, traineeship programme, admission requirements or learning options?
+
+Our team is available to provide information, answer your questions and guide you towards the right programme.
+
+Whether you are a beginner exploring technology for the first time or a professional looking to develop new skills, we would be happy to hear from you.
+
+---
+
+## SECTION 2: CONTACT INFORMATION
+
+Create three or four separate contact cards.
+
+### PHONE NUMBER
+
+08102718528.
+
+Button: CALL US.
+
+Function: Open the phone dialler.
+
+### WHATSAPP
+
+08102718528.
+
+Button: CHAT ON WHATSAPP.
+
+Function: Open a WhatsApp conversation with the academy.
+
+### OUR LOCATIONS
+
+**SURULERE CAMPUS**
+
+No. 39 Surulere, Lagos, Nigeria.
+
+**IBEJU LEKKI CAMPUS**
+
+No. 20A Ibeju Lekki, Lagos, Nigeria.
+
+Include a map placeholder for each location.
+
+Use Google Maps embed links for the exact academy addresses only after the locations have been verified.
+
+---
+
+## SECTION 3: CONTACT FORM
+
+Heading:
+
+**SEND US A MESSAGE**
+
+Supporting text:
+
+Complete the form below and let us know how we can assist you.
+
+### FORM FIELDS
+
+1. Full Name.
+2. Email Address.
+3. Phone Number.
+4. Subject.
+5. What Are You Interested In?
+   - Course Enquiry.
+   - Traineeship Programme.
+   - Admission Information.
+   - Internship Opportunities.
+   - General Enquiry.
+6. Your Message.
+
+Button:
+
+**SEND MESSAGE**
+
+Use a functional form submission system. If using WhatsApp as the submission method, prepare the information in a WhatsApp message and allow the visitor to send it.
+
+Do not invent an academy email address.
+
+---
+
+## SECTION 4: WORKING HOURS
+
+Heading:
+
+**OUR WORKING HOURS**
+
+Display the following information clearly.
+
+Monday – Friday: 9:00 AM – 2:00 PM.
+
+Saturday: 10:00 AM – 5:00 PM.
+
+Sunday: Closed.
+
+Note: These are the general academy working hours. Course advisor availability is Monday to Friday, 9:00 AM – 4:30 PM.
+
+---
+
+## SECTION 5: FINAL CONTACT CALL TO ACTION
+
+Heading:
+
+**READY TO TAKE THE NEXT STEP?**
+
+Description:
+
+Your future in technology begins with a decision to learn and grow. Connect with MEZIRA TECH ACADEMY today and let us help you explore the opportunities waiting for you.
+
+Buttons:
+
+- EXPLORE OUR COURSES.
+- CHAT WITH AN ADVISOR.
+
+---
+
+# WEBSITE FOOTER
+
+Use a deep navy background: #0B1D38.
+
+Footer headings: White (#FFFFFF).
+
+Footer icons: Orange (#FF8A24).
+
+Create a professional four-column footer on desktop and a stacked layout on mobile.
+
+### COLUMN 1: ACADEMY INFORMATION
+
+MEZIRA TECH ACADEMY
+
+Building Skills. Creating Opportunities. Shaping the Future of Technology.
+
+We provide practical technology training, career development and internship placement support to help individuals pursue opportunities in the digital economy.
+
+### COLUMN 2: QUICK LINKS
+
+- Home.
+- About Us.
+- Our Courses.
+- Traineeship.
+- Contact Us.
+
+### COLUMN 3: OUR COURSES
+
+- AI Machine Learning.
+- Data Analysis.
+- Cybersecurity and Ethical Hacking.
+- UI/UX Product Design with AI.
+- AI-Powered Full Stack Development.
+- Digital Marketing with AI.
+- Frontend Development with AI.
+- AI Engineering.
+- Cybersecurity.
+- Backend Development with Python and AI.
+- Cloud and DevOps Engineering.
+- Visual and Graphic Design with AI.
+- Product Management with AI.
+
+### COLUMN 4: CONTACT US
+
+Phone: 08102718528.
+
+WhatsApp: 08102718528.
+
+Surulere Address: No. 39 Surulere, Lagos, Nigeria.
+
+Ibeju Lekki Address: No. 20A Ibeju Lekki, Lagos, Nigeria.
+
+Working Hours:
+
+Monday – Friday: 9:00 AM – 2:00 PM.
+
+Saturday: 10:00 AM – 5:00 PM.
+
+Include clickable phone and WhatsApp icons.
+
+### FOOTER BOTTOM
+
+Display:
+
+© 2026 MEZIRA TECH ACADEMY. All Rights Reserved.
+
+Include links to:
+- Privacy Policy.
+- Terms and Conditions.
+
+These links should lead to separate pages when developed.
+
+---
+
+# FINAL GOOGLE AI STUDIO DEVELOPMENT INSTRUCTIONS
+
+Follow these instructions carefully when constructing the website.
+
+## 1. WEBSITE STRUCTURE
+
+Create the following pages:
+
+1. Home.
+2. About.
+3. Services.
+4. Individual Course Details.
+5. Course Application.
+6. Traineeship.
+7. Traineeship Application.
+8. Contact.
+
+Do not combine all pages into one long page.
+
+Every main navigation item must lead to its corresponding page.
+
+## 2. IMAGE PLACEHOLDERS
+
+Provide dedicated image containers wherever an image is specified.
+
+Do not remove the image containers or replace them with plain text.
+
+Use professional technology-related images that match the subject of each section.
+
+Use appropriate image dimensions and aspect ratios.
+
+All images should be responsive and should not stretch or distort.
+
+## 3. BUTTON FUNCTIONALITY
+
+Every button must perform its intended action.
+
+Implement:
+
+- WhatsApp buttons.
+- Telephone buttons.
+- Course navigation buttons.
+- Course detail buttons.
+- Application buttons.
+- Course advisor buttons.
+- Next cohort buttons.
+- Explore courses buttons.
+- Contact form submission.
+
+Do not create decorative buttons that do nothing.
+
+## 4. WHATSAPP INTEGRATION
+
+Use the academy's number:
+
+08102718528.
+
+Convert it to the international WhatsApp number format:
+
+2348102718528.
+
+Use WhatsApp click-to-chat links.
+
+For application forms, automatically prepare the applicant's information as a readable WhatsApp message.
+
+The visitor must still click Send inside WhatsApp.
+
+Do not claim that an application has been delivered before the visitor sends the message.
+
+## 5. COURSE DETAIL FUNCTIONALITY
+
+Each of the 13 courses must have its own detail page or equivalent dedicated detail view.
+
+The detail page must display:
+- Course introduction.
+- Syllabus.
+- Recommended tools.
+- Duration.
+- Tuition.
+- Learning mode.
+- Learning level.
+- Target audience.
+- Learning location.
+- FAQs.
+- Next cohort enquiry button.
+- Application button.
+
+**IMPORTANT COURSE DURATION REQUIREMENT:**
+
+AI Machine Learning: 20 Weeks on every page.
+
+Cybersecurity and Ethical Hacking: 20 Weeks on every page.
+
+These durations must remain consistent across:
+- Homepage.
+- Services page.
+- Individual course detail pages.
+- Application forms and course information displays.
+- Any other section where these courses are mentioned.
+
+Do not display 16 weeks for either of these courses anywhere on the website.
+
+## 6. DESIGN CONSISTENCY
+
+Maintain the same brand identity throughout all pages.
+
+Use:
+- Navy blue for the primary visual identity.
+- Golden yellow for headings and important buttons.
+- White for readable text and backgrounds.
+- Deep navy for footer and secondary sections.
+- Light blue for highlights.
+- Orange for footer icons.
+
+Maintain professional typography, consistent spacing and clean layouts.
+
+## 7. RESPONSIVENESS
+
+The website must work properly on:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Mobile phones.
+
+On mobile:
+- Navigation should become a hamburger menu.
+- Course cards should stack vertically.
+- Buttons should be easy to tap.
+- Forms should fit the screen.
+- Images should resize correctly.
+- Horizontal tool lists should be scrollable.
+
+## 8. CONTENT ACCURACY
+
+Use the information and figures provided in this document.
+
+Do not invent:
+- New academy locations.
+- Additional contact numbers.
+- Email addresses.
+- Hiring partners.
+- Student statistics.
+- Cohort dates.
+- Testimonials.
+- Additional course fees.
+
+The proposed syllabuses and tools should be treated as suggested website content pending approval by the academy.
+
+Preserve the specified course durations and fees throughout the website.
+
+## 9. FINAL WEBSITE OBJECTIVE
+
+The finished website should position MEZIRA TECH ACADEMY as a professional technology training institution offering practical education, structured learning, career development, mentorship, internship placement and employment support.
+
+The website should make it easy for visitors to:
+
+1. Understand what the academy offers.
+2. Explore all 13 courses.
+3. Compare course information and fees.
+4. Understand the traineeship programme.
+5. Apply for a course.
+6. Contact a course advisor.
+7. Learn about the academy.
+8. Find the academy's locations.
+9. Contact the academy through WhatsApp.
+
+Build the website with a polished, premium and professional appearance.
+
+**IMPORTANT: Follow the page structure and section order in this document. Do not omit any section or course.**
